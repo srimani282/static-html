@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.banner {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.posts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.post {
+  flex: 1 1 200px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+.post h2 {
+  margin: 0 0 0.5rem;
+}
